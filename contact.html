@@ -1,82 +1,88 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تواصل معنا | مؤسسة رزان الطبية - سماعات طبية في الرياض</title>
-<meta name="description" content="تواصل مع مؤسسة رزان الطبية للسمعيات في الرياض - اتصال هاتفي مباشر، ووكيل معتمد لسماعات Bernafon و Sonic.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مؤسسة رزان الطبية — فرع الرياض | تواصل معنا</title>
+<meta name="description" content="مؤسسة رزان الطبية فرع الرياض — وكيل معتمد لسماعات Bernafon و Sonic الطبية. اتصل بنا أو زر موقعنا.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--teal:#0e6b63;--teal-dark:#0a4f49;--teal-light:#e6f4f2;--ink:#1d2b2a;--muted:#5b6f6d;--card:#fff;--bg:#f4f9f8}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
-.wrap{max-width:900px;margin:0 auto;padding:0 18px}
-header{background:#fff;border-bottom:1px solid #dcecea;padding:14px 0}
-.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.2rem;color:var(--teal-dark)}
-.brand img{width:46px;height:46px;border-radius:12px}
-.brand small{display:block;font-weight:500;font-size:.8rem;color:var(--muted)}
-.hero{background:linear-gradient(160deg,var(--teal-dark) 0%,var(--teal) 60%,#12897e 100%);color:#fff;padding:48px 0 52px;text-align:center}
-.hero h1{font-size:2.1rem;font-weight:800;margin-bottom:8px}
-.hero p{opacity:.92;margin-bottom:26px}
-.call-btn{display:inline-flex;align-items:center;gap:12px;background:#fff;color:var(--teal-dark);font-weight:800;font-size:1.35rem;padding:16px 38px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.18)}
-.call-btn svg{width:28px;height:28px;fill:var(--teal)}
-.call-note{margin-top:14px;font-size:.95rem;opacity:.85}
-section{padding:44px 0}
-h2{text-align:center;font-size:1.5rem;color:var(--teal-dark);margin-bottom:26px}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-@media(max-width:640px){.cards{grid-template-columns:1fr}}
-.card{background:var(--card);border:1px solid #e0ecea;border-radius:18px;overflow:hidden;text-align:center;padding:22px}
-.card img{max-width:100%;height:200px;object-fit:contain;margin-bottom:14px}
-.card h3{color:var(--teal-dark);font-size:1.15rem;margin-bottom:4px}
-.card p{color:var(--muted);font-size:.9rem}
-.addr{background:var(--card);border:1px solid #e0ecea;border-radius:18px;padding:24px;text-align:center}
-.addr .place{font-weight:700;font-size:1.1rem;color:var(--ink);margin-bottom:12px}
-.map-btn{display:inline-block;margin-top:6px;background:var(--teal);color:#fff;font-weight:700;padding:12px 30px;border-radius:999px;text-decoration:none}
-footer{text-align:center;color:var(--muted);font-size:.85rem;padding:26px 0 40px}
-a{color:var(--teal);text-decoration:none}
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --sky:#29B6F6; --sky-deep:#0277BD; --sky-dark:#01579B;
+    --sky-soft:#E8F6FE; --ink:#123a56;
+  }
+  body{
+    font-family:'Tajawal',sans-serif; color:var(--ink);
+    background:linear-gradient(180deg,var(--sky-soft) 0%,#ffffff 45%,var(--sky-soft) 100%);
+    min-height:100vh;
+  }
+  .wrap{max-width:640px;margin:0 auto;padding:24px 16px 40px}
+  .card{background:#fff;border-radius:22px;box-shadow:0 8px 30px rgba(2,119,189,.12);padding:28px 22px;margin-bottom:18px;text-align:center}
+  .logo{width:min(320px,80%);height:auto;display:block;margin:0 auto 14px}
+  h1{font-size:26px;font-weight:800;color:var(--sky-dark);margin-bottom:4px}
+  .branch{font-size:17px;font-weight:500;color:var(--sky-deep)}
+  .tagline{margin-top:12px;font-size:15px;color:#4a6b82}
+  .tagline strong{color:var(--sky-dark)}
+  .call-btn{
+    display:block;margin:6px auto 10px;padding:18px 20px;border-radius:18px;
+    background:linear-gradient(135deg,var(--sky) 0%,var(--sky-deep) 100%);
+    color:#fff;text-decoration:none;font-size:22px;font-weight:800;
+    box-shadow:0 10px 24px rgba(2,119,189,.35);
+  }
+  .call-btn small{display:block;font-size:15px;font-weight:500;margin-top:6px;direction:ltr;letter-spacing:1px}
+  .call-note{font-size:13.5px;color:#6b8aa0;margin-top:8px}
+  .section-title{font-size:18px;font-weight:800;color:var(--sky-dark);margin-bottom:12px;display:flex;align-items:center;justify-content:center;gap:8px}
+  .section-title::before,.section-title::after{content:"";height:2px;width:34px;background:var(--sky);border-radius:2px}
+  .addr{font-size:16px;line-height:1.9}
+  .map-link{
+    display:inline-block;margin-top:12px;padding:12px 26px;border-radius:14px;
+    border:2px solid var(--sky);color:var(--sky-deep);text-decoration:none;font-weight:700;font-size:16px;
+    background:var(--sky-soft);
+  }
+  .brands{display:flex;gap:14px}
+  .brand{flex:1;background:var(--sky-soft);border-radius:16px;padding:14px 10px;border:1px solid #d3ecfa}
+  .brand img{width:100%;height:auto;border-radius:10px;background:#fff}
+  .brand span{display:block;margin-top:8px;font-weight:700;color:var(--sky-dark);font-size:15px}
+  .foot{text-align:center;font-size:13px;color:#7d99ad;margin-top:10px;line-height:1.9}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="brand">
-<img src="logo.png" alt="شعار مؤسسة رزان الطبية">
-<span>مؤسسة رزان الطبية<small>فرع الرياض — سماعات طبية</small></span>
-</div></div></header>
+<div class="wrap">
 
-<div class="hero"><div class="wrap">
-<h1>تواصل معنا</h1>
-<p>لأي استفسار عن السماعات الطبية، فحص السمع، أو الصيانة — يسعدنا اتصالك</p>
-<a class="call-btn" href="tel:+966565254513">
-<svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
-<span dir="ltr">+966 56 525 4513</span>
-</a>
-<div class="call-note">التواصل عن طريق الاتصال الهاتفي فقط</div>
-</div></div>
+  <div class="card">
+    <img class="logo" src="razan-logo.png" alt="شعار مؤسسة رزان الطبية">
+    <h1>مؤسسة رزان الطبية</h1>
+    <div class="branch">فرع الرياض — مركز رزان الطبي للسمعيات</div>
+    <p class="tagline">وكيل معتمد لسماعات <strong>Bernafon</strong> السويسرية و <strong>Sonic</strong> الطبية لضعاف السمع</p>
+  </div>
 
-<section><div class="wrap">
-<h2>وكيل معتمد لسماعات</h2>
-<div class="cards">
-<div class="card">
-<img src="bernafon.png" alt="سماعة Bernafon الطبية">
-<h3>سماعات Bernafon</h3>
-<p>تكنولوجيا سويسرية لصوت طبيعي وواضح</p>
-</div>
-<div class="card">
-<img src="sonic.png" alt="سماعة Sonic الطبية">
-<h3>سماعات Sonic</h3>
-<p>صوت نقي وتصميم مريح يناسب كل الأعمار</p>
-</div>
-</div>
-</div></section>
+  <div class="card">
+    <div class="section-title">اتصل بنا</div>
+    <a class="call-btn" href="tel:+966565254513">📞 اضغط للاتصال بنا
+      <small>+966 56 525 4513</small>
+    </a>
+    <div class="call-note">للاستفسار والحجز — اتصال هاتفي</div>
+  </div>
 
-<section style="padding-top:0"><div class="wrap">
-<div class="addr">
-<div class="place">الرياض — شارع الفرزدق، حي الضباط 12627</div>
-<a class="map-btn" href="https://maps.app.goo.gl/qqGPTM3Z9vCYU21m8">افتح موقعنا على الخريطة</a>
-</div>
-</div></section>
+  <div class="card">
+    <div class="section-title">موقعنا</div>
+    <p class="addr">الرياض — حي الضباط<br>شارع الفرزدق، 12627</p>
+    <a class="map-link" href="https://maps.app.goo.gl/qqGPTM3Z9vCYU21m8">🗺️ افتح الموقع على الخريطة</a>
+  </div>
 
-<footer>مؤسسة رزان الطبية — فرع الرياض · سماعات طبية · فحص سمع · برمجة وصيانة</footer>
+  <div class="card">
+    <div class="section-title">علاماتنا</div>
+    <div class="brands">
+      <div class="brand"><img src="bernafon.png" alt="سماعات Bernafon"><span>Bernafon</span></div>
+      <div class="brand"><img src="sonic.png" alt="سماعات Sonic"><span>Sonic</span></div>
+    </div>
+  </div>
+
+  <div class="foot">إعداد: المهندس محمد العطار<br>مؤسسة رزان الطبية — فرع الرياض</div>
+
+</div>
 </body>
 </html>
