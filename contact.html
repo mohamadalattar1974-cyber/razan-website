@@ -54,9 +54,14 @@
   .hour-row .h-label{font-weight:700;color:var(--sky-dark);font-size:15.5px;white-space:nowrap}
   .hour-row .h-time{font-weight:800;color:var(--sky-deep);font-size:16.5px;text-align:left;direction:rtl}
   .hour-days{display:inline-block;margin-top:2px;padding:6px 18px;border-radius:999px;background:linear-gradient(135deg,var(--sky) 0%,var(--sky-deep) 100%);color:#fff;font-weight:800;font-size:15px}
-  .brands{display:flex;gap:14px}
-  .brand{flex:1;background:var(--sky-soft);border-radius:16px;padding:14px 10px;border:1px solid #d3ecfa}
-  .brand img{width:100%;height:auto;border-radius:10px;background:#fff}
+  .brands{display:flex;gap:14px;margin-top:64px}
+  .brand{flex:1;background:var(--sky-soft);border-radius:16px;padding:0 10px 14px;border:1px solid #d3ecfa;overflow:visible;display:flex;flex-direction:column;align-items:center}
+  .brand span{margin-top:auto!important}
+  .brand img{display:block;margin:-58px auto 8px;width:auto;background:none;border-radius:0;
+    transform:perspective(700px) rotateY(-10deg) rotateX(4deg);
+    filter:drop-shadow(0 16px 10px rgba(1,87,155,.38)) drop-shadow(0 3px 3px rgba(0,0,0,.28)) drop-shadow(0 0 1px rgba(255,255,255,.9))}
+  .brand img.b105{height:158px;margin-bottom:20px}
+  .brand img.ric{height:auto;width:150px;margin-top:-26px;margin-bottom:30px}
   .brand span{display:block;margin-top:8px;font-weight:700;color:var(--sky-dark);font-size:15px}
   .foot{text-align:center;font-size:13px;color:#7d99ad;margin-top:10px;line-height:1.9}
 </style>
@@ -112,8 +117,8 @@
   <div class="card">
     <div class="section-title">علاماتنا</div>
     <div class="brands">
-      <div class="brand"><img src="bernafon.png" alt="سماعات Bernafon"><span>Bernafon</span></div>
-      <div class="brand"><img src="sonic.png" alt="سماعات Sonic"><span>Sonic</span></div>
+      <div class="brand"><img class="b105" src="bernafon-b105.png" alt="سماعة Bernafon BTE 105"><span>Bernafon</span></div>
+      <div class="brand"><img class="ric" src="sonic-ric.png" alt="سماعة Sonic RIC"><span>Sonic</span></div>
     </div>
   </div>
 
