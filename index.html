@@ -38,10 +38,17 @@
   .section-title::before,.section-title::after{content:"";height:2px;width:34px;background:var(--sky);border-radius:2px}
   .addr{font-size:16px;line-height:1.9}
   .map-link{
-    display:inline-block;margin-top:12px;padding:12px 26px;border-radius:14px;
+    display:inline-block;margin-top:2px;padding:12px 26px;border-radius:14px;
     border:2px solid var(--sky);color:var(--sky-deep);text-decoration:none;font-weight:700;font-size:16px;
     background:var(--sky-soft);
   }
+  .loc-copy{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:18px;flex-wrap:wrap}
+  .loc-url{flex:1 1 150px;min-width:150px}
+  .loc-label{font-size:15px;font-weight:700;color:var(--sky-dark);margin-bottom:8px}
+  .loc-text{direction:ltr;text-align:left;font-size:13px;word-break:break-all;background:var(--sky-soft);border:1px dashed var(--sky);border-radius:10px;padding:10px;user-select:all;-webkit-user-select:all;color:var(--ink)}
+  .loc-qr{flex:0 0 auto;text-align:center}
+  .loc-qr img{width:120px;height:120px;display:block;margin:0 auto 6px;border:1px solid #d3ecfa;border-radius:8px;background:#fff}
+  .loc-qr span{font-size:14px;font-weight:700;color:var(--sky-dark)}
   .hours{display:flex;flex-direction:column;gap:10px;margin-top:4px}
   .hour-row{display:flex;align-items:center;justify-content:space-between;background:var(--sky-soft);border:1px solid #d3ecfa;border-radius:14px;padding:12px 16px}
   .hour-row .h-label{font-weight:700;color:var(--sky-dark);font-size:15.5px;white-space:nowrap}
@@ -94,6 +101,16 @@
     <div class="section-title">موقعنا</div>
     <p class="addr">الرياض — حي الضباط<br>شارع الفرزدق، 12627</p>
     <a class="map-link" href="https://maps.app.goo.gl/qqGPTM3Z9vCYU21m8">🗺️ افتح الموقع على الخريطة</a>
+    <div class="loc-copy">
+      <div class="loc-url">
+        <div class="loc-label">انسخ رابط الموقع</div>
+        <div class="loc-text" dir="ltr">https://maps.app.goo.gl/qqGPTM3Z9vCYU21m8</div>
+      </div>
+      <div class="loc-qr">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMYAAADGAQAAAACh4MLwAAABfElEQVR4nO2YMY7cQAwEa5YCNuQCfhD1Nf9s9in3Ayo8gEI7GMmRL3FyDG4CKWBSaDXZHA3x73M+vijATwVQApimZUgTX0JGtWALSRcYQJik7MIGYZoQysBlibVg+1uJ9arvI/iycgx84r+3RmwbINhc5y/OLQBcHB3YHvAeY3Dsz4/9mdjHfo4xXh3Y0HUmoGuSSFKLXjj27dg3MM3t2D9fcOznq4duSRHKWB1qmvjsMt+kumeaZZhmubrkgqYSSUossQRXeQe/oVzRcHEW4LO66KbyuQgv6dTJb4RllEuSSZb00c2kgvKJT8son138plk+7XKaOvntAfFMPsf+zLB8W4Ylz2wye2P5TRmWSILooRtXkmYoV57SyG8ZEBDlwqUEokfW33tIxtUIazNv8k0TwKTFCdFmvj3WF4T39UxqbSPfz3bfs5KVC538dld8cgx4j1cUjLG30k0ZJpXPWkOvB5sk0xVbdW+bPdgAlm51X+179On4+cf1X5U/NKZWTo3PhNgAAAAASUVORK5CYII=" alt="رمز QR لرابط الموقع على الخريطة">
+        <span>امسح رابط الموقع</span>
+      </div>
+    </div>
   </div>
 
   <div class="card">
